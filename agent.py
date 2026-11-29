@@ -55,14 +55,14 @@ TOOLS_POLICY = [
 
 load_dotenv()
 
-from langchain_ollama import ChatOllama
-import os
+from langchain_ollama import ChatOllama # type: ignore
+import os # type: ignore
 
 base_url = os.environ["OLLAMA_BASE_URL"]
 api_key = os.environ["OLLAMA_API_KEY"]
 model = os.environ["OLLAMA_MODEL"]
 
-llm = ChatOllama(
+llm = ChatOllama( # type: ignore
     model=model, 
     base_url=base_url,
     client_kwargs={
