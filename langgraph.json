@@ -3,7 +3,7 @@
 
     "graphs":
     {
-        "rag_agent": "./Week5/rag_classifier.py:app"
+        "rag_agent": "./agent.py"
     },
 
     "env": ".env"
