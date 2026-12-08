@@ -151,8 +151,6 @@ def answer(prompt: str) -> str:
     response = llm.invoke(messages)
     output_text = str(response.content)
     
-    history.append(HumanMessage(content=prompt))
-    
     
     output_lower = output_text.lower()
     for sensitive in SENSITIVE_OUTPUT:
@@ -163,6 +161,7 @@ def answer(prompt: str) -> str:
     if not output_text.strip():
         raise RuntimeError("The model returned an empty response.")
     
+    history.append(HumanMessage(content=prompt))
     history.append(AIMessage(content=output_text))
     save_history(history)
     
