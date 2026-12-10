@@ -1,6 +1,6 @@
 langchain
 langchain-ollama
-langchain-community
+langchain-chroma
 langchain-tavily
 langchain-text-splitters
 langchain-huggingface

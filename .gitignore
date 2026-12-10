@@ -4,4 +4,4 @@ Projeto_AA_PT.pdf
 .venv
 .venv313
 storage
-langgraph.json
+__pycache__
